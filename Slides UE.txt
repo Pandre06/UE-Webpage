@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="United Engineers - Leading provider of industrial valves, instrumentation, and automation solutions in Vijayawada, Andhra Pradesh. 3+ years experience, 550+ quotations, 300+ orders completed.">
+    <meta name="keywords" content="valves, instrumentation, automation, industrial equipment, Vijayawada, Andhra Pradesh, pressure gauges, flow meters, control valves, PLCs, SCADA">
+    <title>United Engineers - Valves, Instrumentation & Automation | Vijayawada</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo i {
+            color: #f97316;
+            font-size: 2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: #f97316;
+            transform: translateY(-2px);
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #f97316 100%);
+            color: white;
+            padding: 150px 2rem 100px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s;
+        }
+
+        .hero .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #fbbf24;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: #f97316;
+            color: white;
+            box-shadow: 0 10px 30px rgba(249, 115, 22, 0.3);
+        }
+
+        .btn-primary:hover {
+            background: #ea580c;
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(249, 115, 22, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #1e3a8a;
+        }
+
+        .btn-secondary:hover {
+            background: #f3f4f6;
+            transform: translateY(-3px);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-products {
+            padding: 4rem 2rem;
+            background: white;
+        }
+
+        .hero-products-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .hero-product-item {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s;
+            cursor: pointer;
+        }
+
+        .hero-product-item:hover {
+            transform: translateY(-15px) scale(1.05);
+            box-shadow: 0 20px 50px rgba(30, 58, 138, 0.2);
+        }
+
+        .hero-product-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: all 0.4s;
+        }
+
+        .hero-product-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .hero-product-item h3 {
+            padding: 1.5rem;
+            text-align: center;
+            color: #1e3a8a;
+            font-size: 1.1rem;
+            background: linear-gradient(135deg, #f9fafb 0%, #e5e7eb 100%);
+            margin: 0;
+        }
+
+        .stats {
+            background: linear-gradient(135deg, #f97316 0%, #fb923c 100%);
+            color: white;
+            padding: 4rem 2rem;
+        }
+
+        .stats-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .stat-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1.2rem;
+        }
+
+        .about {
+            padding: 6rem 2rem;
+            background: #f9fafb;
+        }
+
+        .about-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+        }
+
+        .about-content h2 {
+            font-size: 2.5rem;
+            color: #1e3a8a;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-content p {
+            font-size: 1.1rem;
+            color: #4b5563;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s;
+        }
+
+        .feature-item:hover {
+            transform: translateX(10px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-item i {
+            font-size: 2rem;
+            color: #f97316;
+        }
+
+        .products {
+            padding: 6rem 2rem;
+            background: white;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: #1e3a8a;
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            font-size: 1.2rem;
+            color: #6b7280;
+        }
+
+        .products-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, #3b82f6, #1e3a8a);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: white;
+        }
+
+        .product-content {
+            padding: 2rem;
+        }
+
+        .product-content h3 {
+            font-size: 1.5rem;
+            color: #1e3a8a;
+            margin-bottom: 1rem;
+        }
+
+        .product-content p {
+            color: #6b7280;
+            margin-bottom: 1rem;
+        }
+
+        .product-tag {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: #fef3c7;
+            color: #92400e;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .why-choose {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+        }
+
+        .why-grid {
+            max-width: 1200px;
+            margin: 3rem auto 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .why-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .why-card:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-10px);
+        }
+
+        .why-card i {
+            font-size: 3rem;
+            color: #f97316;
+            margin-bottom: 1rem;
+        }
+
+        .why-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact {
+            padding: 6rem 2rem;
+            background: #f9fafb;
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: start;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-item i {
+            font-size: 2rem;
+            color: #f97316;
+            margin-top: 0.5rem;
+        }
+
+        .contact-item h3 {
+            color: #1e3a8a;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #1e3a8a;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e5e7eb;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #f97316;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        footer {
+            background: #1e3a8a;
+            color: white;
+            padding: 3rem 2rem 1rem;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: #f97316;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a:hover {
+            color: #f97316;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu {
+                display: block;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: #1e3a8a;
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1rem;
+                transform: translateY(-100%);
+                opacity: 0;
+                pointer-events: none;
+                transition: all 0.3s;
+            }
+
+            .nav-links.active {
+                transform: translateY(0);
+                opacity: 1;
+                pointer-events: all;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .about-container,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-products-container {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 1rem;
+            }
+
+            .hero-product-item h3 {
+                font-size: 0.9rem;
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-cog"></i>
+                <span>UNITED ENGINEERS</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>UNITED ENGINEERS</h1>
+            <p class="subtitle">Valves • Instrumentation • Automation</p>
+            <p>Your Trusted Partner in Industrial Solutions</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">Get a Quote</a>
+                <a href="#products" class="btn btn-secondary">Our Products</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="hero-products">
+        <div class="hero-products-container">
+            <div class="hero-product-item">
+                <img src="https://industrialvalves.co.zw/wp-content/uploads/2025/02/Industrial-Valves-Accessories_A.jpg" alt="Industrial Valves">
+                <h3>Industrial Valves</h3>
+            </div>
+            <div class="hero-product-item">
+                <img src="https://www.midwestinstrument.com/wp-content/uploads/2022/07/Selecting-the-right-pressure-gauge.jpg" alt="Pressure Gauges">
+                <h3>Pressure Gauges</h3>
+            </div>
+            <div class="hero-product-item">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2022/9/UG/AL/ZI/4028710/flow-transmitter-1000x1000.png" alt="Flow Transmitters">
+                <h3>Flow Transmitters</h3>
+            </div>
+            <div class="hero-product-item">
+                <img src="https://5.imimg.com/data5/IA/AI/MY-602541/pt-100-temperature-sensors-250x250.jpg" alt="Temperature Sensors">
+                <h3>Temperature Sensors</h3>
+            </div>
+            <div class="hero-product-item">
+                <img src="https://www.mtu.edu/gradschool/programs/certificates/automation-controls-mechatronic-systems/images/automation-controls-mechatronic-systems-banner2400.jpg" alt="Control Systems">
+                <h3>Control Systems</h3>
+            </div>
+            <div class="hero-product-item">
+                <img src="https://www.amdmachines.com/wp-content/uploads/Aerospace.jpg" alt="Automation Equipment">
+                <h3>Automation Equipment</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-number" data-target="3">0</div>
+                <div class="stat-label">Years of Excellence</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="550">0</div>
+                <div class="stat-label">Quotations Delivered</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="300">0</div>
+                <div class="stat-label">Orders Completed</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="100">0</div>
+                <div class="stat-label">Happy Clients</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?w=800&h=600&fit=crop" alt="Industrial Equipment">
+            </div>
+            <div class="about-content">
+                <h2>About United Engineers</h2>
+                <p>With over 3 years of industry experience, United Engineers has established itself as a leading provider of high-quality valves, instrumentation, and automation solutions. Based in Vijayawada, Andhra Pradesh, we serve industries across India with excellence and reliability.</p>
+                <p>Our commitment to quality, competitive pricing, and quick delivery has earned us the trust of over 100+ satisfied clients and completion of 300+ orders.</p>
+                <div class="features">
+                    <div class="feature-item">
+                        <i class="fas fa-award"></i>
+                        <div>
+                            <strong>Premium Quality</strong>
+                            <p>Certified products</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shipping-fast"></i>
+                        <div>
+                            <strong>Quick Delivery</strong>
+                            <p>On-time service</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-dollar-sign"></i>
+                        <div>
+                            <strong>Best Prices</strong>
+                            <p>Competitive rates</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-headset"></i>
+                        <div>
+                            <strong>Expert Support</strong>
+                            <p>24/7 assistance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <div class="section-header">
+            <h2>Our Products & Services</h2>
+            <p>Comprehensive industrial solutions for every need</p>
+        </div>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <i class="fas fa-circle-notch"></i>
+                </div>
+                <div class="product-content">
+                    <h3>Industrial Valves</h3>
+                    <p>Ball valves, gate valves, globe valves, butterfly valves, and control valves for all industrial applications.</p>
+                    <span class="product-tag">High Quality</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <i class="fas fa-tachometer-alt"></i>
+                </div>
+                <div class="product-content">
+                    <h3>Instrumentation</h3>
+                    <p>Pressure gauges, temperature sensors, flow meters, level transmitters, and process indicators.</p>
+                    <span class="product-tag">Precision Tested</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="product-content">
+                    <h3>Automation Solutions</h3>
+                    <p>PLCs, SCADA systems, control panels, actuators, and complete automation packages.</p>
+                    <span class="product-tag">Advanced Tech</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <i class="fas fa-wrench"></i>
+                </div>
+                <div class="product-content">
+                    <h3>Valve Actuators</h3>
+                    <p>Pneumatic, electric, and hydraulic actuators for precise valve control and automation.</p>
+                    <span class="product-tag">Reliable</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="product-content">
+                    <h3>Process Control</h3>
+                    <p>Controllers, recorders, data loggers, and process monitoring equipment for optimal operations.</p>
+                    <span class="product-tag">Smart Solutions</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <div class="product-content">
+                    <h3>Maintenance & Support</h3>
+                    <p>Installation, commissioning, maintenance services, and technical support for all products.</p>
+                    <span class="product-tag">Expert Care</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose" id="why-us">
+        <div class="section-header">
+            <h2>Why Choose United Engineers?</h2>
+            <p>Excellence in every aspect of our service</p>
+        </div>
+        <div class="why-grid">
+            <div class="why-card">
+                <i class="fas fa-gem"></i>
+                <h3>Premium Quality</h3>
+                <p>We source and supply only certified, high-quality products from trusted manufacturers.</p>
+            </div>
+            <div class="why-card">
+                <i class="fas fa-rocket"></i>
+                <h3>Quick Delivery</h3>
+                <p>Fast turnaround times ensure your projects stay on schedule without delays.</p>
+            </div>
+            <div class="why-card">
+                <i class="fas fa-tags"></i>
+                <h3>Best Offers</h3>
+                <p>Competitive pricing without compromising on quality. Get the best value for your investment.</p>
+            </div>
+            <div class="why-card">
+                <i class="fas fa-user-tie"></i>
+                <h3>Expert Team</h3>
+                <p>Our experienced professionals provide technical expertise and personalized solutions.</p>
+            </div>
+            <div class="why-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Certified Products</h3>
+                <p>All products meet international standards with proper certifications and documentation.</p>
+            </div>
+            <div class="why-card">
+                <i class="fas fa-handshake"></i>
+                <h3>Customer Trust</h3>
+                <p>Built on relationships: 300+ successful orders and 550+ quotations served with dedication.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <h2>Get in Touch</h2>
+            <p>Let's discuss your requirements</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Our Location</h3>
+                        <p>Door no. 21-11/12-4A, Saibaba Colony<br>Madhura Nagar, Vijayawada<br>NTR District, Andhra Pradesh – 520011</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h3>Call Us</h3>
+                        <p><a href="tel:8688687841" style="color: #1e3a8a; font-weight: 600;">8688687841</a></p>
+                        <p>Mon - Sat: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h3>Email Us</h3>
+                        <p><a href="mailto:sales@unitedengineers.in" style="color: #1e3a8a; font-weight: 600;">sales@unitedengineers.in</a></p>
+                        <p>We'll respond within 24 hours</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-file-invoice"></i>
+                    <div>
+                        <h3>GST Number</h3>
+                        <p style="font-weight: 600; color: #1e3a8a;">37DCZPB9169R1Z6</p>
+                        <p>Registered business</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h3 style="color: #1e3a8a; margin-bottom: 1.5rem;">Request a Quote</h3>
+                <form onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label>Your Name *</label>
+                        <input type="text" required placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address *</label>
+                        <input type="email" required placeholder="your.email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" required placeholder="Your contact number">
+                    </div>
+                    <div class="form-group">
+                        <label>Your Requirements *</label>
+                        <textarea required placeholder="Tell us about your project requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        <i class="fas fa-paper-plane"></i> Send Enquiry
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>United Engineers</h3>
+                <p>Leading provider of valves, instrumentation, and automation solutions in Andhra Pradesh.</p>
+                <p style="margin-top: 1rem;"><strong>GST:</strong> 37DCZPB9169R1Z6</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#products">Products</a>
+                <a href="#why-us">Why Choose Us</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-phone"></i> 8688687841</p>
+                <p><i class="fas fa-envelope"></i> sales@unitedengineers.in</p>
+                <p><i class="fas fa-map-marker-alt"></i> Vijayawada, AP 520011</p>
+            </div>
+            <div class="footer-section">
+                <h3>Business Hours</h3>
+                <p>Monday - Saturday</p>
+                <p>9:00 AM - 6:00 PM</p>
+                <p style="margin-top: 1rem;">Sunday: Closed</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 United Engineers. All rights reserved. | Designed with excellence</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        function handleSubmit(e) {
+            e.preventDefault();
+            alert('Thank you for your enquiry! We will contact you within 24 hours.');
+            e.target.reset();
+        }
+
+        function animateNumbers() {
+            const stats = document.querySelectorAll('.stat-number');
+            stats.forEach(stat => {
+                const target = parseInt(stat.getAttribute('data-target'));
+                let current = 0;
+                const increment = target / 50;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        stat.textContent = target + '+';
+                        clearInterval(timer);
+                    } else {
+                        stat.textContent = Math.floor(current);
+                    }
+                }, 30);
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(animateNumbers, 500);
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    document.getElementById('navLinks').classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>          
