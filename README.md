@@ -49,4 +49,3 @@ The website highlights United Engineers as a trusted industrial solutions, with 
 
 This project was created to provide United Engineers with a strong digital presence, improve customer engagement, and clearly communicate the company’s expertise and credibility in industrial solutions.
 
-© 2025 United Engineers. All rights reserved.
